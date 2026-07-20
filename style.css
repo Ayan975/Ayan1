@@ -1,0 +1,1100 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { width: 100%; max-width: 100%; overflow-x: hidden; margin: 0; padding: 0; }
+img { max-width: 100%; }
+
+.golden
+{
+    width: 100%;
+    height: 40px;
+    background-color: #c5a16f;
+}
+
+#p
+{
+    font-size: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.main
+{
+    height: 90px;
+    width: 100%;
+    display: flex;
+}
+
+.logo
+{
+    padding: 20px;
+}
+
+.ul
+{
+   display: flex;
+   padding-top: 35px;
+}
+
+.ul #li
+{
+    margin-left: 40px;
+    list-style: none;
+}
+
+.ul #li #a
+{
+    font-size: 20px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: none;
+    color: black;
+}
+
+.ul #li #a:hover
+{
+    color: #c5a16f;
+}
+
+#i
+{
+    font-size: 22px;
+    margin-left: 35px;
+    opacity: 0.90;
+}
+
+.box
+{
+   padding-top: 30px;
+   margin-left: 90px;
+}
+
+#a1
+{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border: 2px solid #c5a16f;
+    padding: 20px 25px 20px 25px;
+    border-radius: 50px;
+}
+
+#a1:hover
+{
+    background-color: #c5a16f;
+    transition: 0.3s all ease-in;
+}
+
+#i1
+{
+    font-size: 20px;
+}
+
+#a2
+{
+    text-decoration: none;
+    background-color: rgb(20, 20, 87);
+    color: white;
+    font-size: 20px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 20px 25px 20px 25px;
+    border-radius: 50px;
+    margin-left: 10px;
+}
+
+#a2:hover
+{
+    background-color: #c5a16f;
+    transition: 0.3s all ease-in;
+}
+
+#i2
+{
+    font-size: 22px;
+    margin-left: 15px;
+}
+
+.menu-toggle{
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+    padding: 30px;
+}
+
+@media (max-width:1024px){
+
+.main{
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.menu-toggle{
+    display: block;
+}
+
+.ul{
+    position: absolute;
+    top:90px;
+    left:0;
+    width:100%;
+    background:white;
+    display:none;
+    flex-direction:column;
+    align-items:center;
+    padding:20px 0;
+    z-index:999;
+}
+
+.ul.active{
+    display:flex;
+}
+
+.ul #li{
+    margin:18px 0;
+}
+
+#i{
+    margin:15px 0;
+}
+
+.box{
+    display:none;
+}
+
+.logo img{
+    width:150px;
+}
+
+}
+
+@media (max-width:480px){
+
+.logo img{
+    width:120px;
+}
+
+.menu-toggle{
+    font-size:26px;
+    padding:25px;
+}
+
+.ul #li #a{
+    font-size:18px;
+}
+
+}
+
+.image
+{
+    background-image: url(5718.jpg);
+    background-size: cover;
+    width: 100%;
+    height: 700px;
+}
+
+#h1
+{
+    color: white;
+    font-size: 55px;
+    font-weight: 500;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding-top: 120px;
+    margin-left: 20px;
+}
+
+#h2
+{
+    color: white;
+    font-size: 55px;
+    font-weight: 500;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding-top: 20px;
+    margin-left: 20px;
+}
+
+#h3
+{
+    color: #c5a16f;
+    font-size: 65px;
+    font-weight: 500;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-top: 20px;
+    margin-left: 20px;
+}
+
+#p1
+{
+    color: white;
+    font-size: 20px;
+    font-family: arial;
+    padding-top: 30px;
+    margin-left: 40px;
+}
+
+.box1
+{
+    padding-top: 50px;
+    margin: 25px;
+}
+
+#a3
+{
+    text-decoration: none;
+    background-color: #8a9a85;
+    color: white;
+    font-size: 20px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 20px 25px 20px 25px;
+    border-radius: 50px;
+    margin-left: 20px;
+}
+
+#a3:hover
+{
+    background-color: #c5a16f;
+    transition: 0.3s all ease-in;
+}
+
+.passion
+{
+    display: flex;
+    padding-top: 120px;
+}
+
+.img
+{
+    margin-left: 50px;
+     
+}
+
+#img
+{
+    height: 600px;
+    width: 700px;
+     border: 4px solid #c5a16f;
+}
+
+.Family
+{
+    margin-left: 50px;
+}
+
+#h4
+{
+    font-size: 60px;
+    font-weight: 400;
+}
+
+#h5
+{
+    color: #c5a16f;
+}
+
+#p2
+{
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding-top: 20px;
+}
+
+#p3
+{
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding-top: 20px;
+}
+
+#p4
+{
+    font-size: 20px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding-top: 20px;
+    font-weight: bold;
+    font-style: italic;
+    padding-bottom: 40px;
+}
+
+#a4
+{
+    text-decoration: none;
+    background-color: #8a9a85;
+    color: white;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 15px 25px 15px 25px;
+    border-radius: 50px;
+}
+
+#a4:hover
+{
+    background-color: #c5a16f;
+    transition: 0.3s all ease-in;
+}
+
+.collection
+{
+    padding-top: 100px;
+}
+
+.name
+{
+    text-align: center;
+}
+
+#h6
+{
+    font-size: 60px;
+    font-weight: 400;
+}
+
+#h7
+{
+    color: #c5a16f;
+}
+
+.img1
+{
+    display: flex;
+    margin-left: 10px;
+    padding-top: 20px;
+}
+
+.img-box {
+    position: relative;
+    width: 490px;
+    margin-left: 10px;
+}
+
+.img-box img {
+    width: 100%;
+    display: block;
+    height: 400px;
+}
+
+.img-text {
+    position: absolute;
+    top: 90%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 28px;
+    font-weight: 400;
+    padding: 10px 15px;
+}
+
+.img2
+{
+    display: flex;
+    padding-top: 13px;
+    margin-left: 10px;
+}
+
+.img-box1 {
+    position: relative;
+    width: 740px;
+    margin-left: 10px;
+}
+
+.img-box1 img {
+    width: 100%;
+    display: block;
+    height: 400px;
+}
+
+.img-text1 {
+    position: absolute;
+    top: 90%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 28px;
+    font-weight: 400;
+    padding: 10px 15px;
+}
+
+.a5
+{
+    padding-top: 70px;
+    text-align: center;
+    padding-bottom: 80px;
+}
+
+#a5
+{
+    text-decoration: none;
+    background-color: #8a9a85;
+    color: white;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 15px 25px 15px 25px;
+    border-radius: 50px;
+}
+
+#a5:hover
+{
+    background-color: #c5a16f;
+    transition: 0.3s all ease-in;
+}
+
+.Signature
+{
+    width: 100%;
+    height: 730px;
+    background-color: #ebe5dc;
+    display: flex;
+}
+
+#egg
+{
+    height: 730px;
+    margin-left: 40px;
+}
+
+.h8
+{
+    padding-top: 40px;
+    margin-left: 13px;
+}
+
+#h8
+{
+    font-size: 60px;
+    font-weight: 400;
+}
+
+#h9
+{
+    color: #c5a16f;
+}
+
+.ul1 #li1
+{
+    list-style: none;
+    font-size: 20px;
+    background-color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 15px;
+    border-right: 4px solid #c5a16f;
+    border-bottom: 4px solid #c5a16f;
+}
+
+.ul1 #li1:hover
+{
+    background-color: #c5a16f;
+    transition: 0.3s all ease-in;
+    color: black;
+}
+
+#p5
+{
+    padding-top: 20px;
+}
+
+#p6
+{
+    padding-top: 10px;
+}
+
+#p7
+{
+    padding-top: 10px;
+}
+
+#p8
+{
+    padding-top: 10px;
+}
+
+#p9
+{
+    padding-top: 10px;
+}
+
+#p10
+{
+    padding-top: 10px;
+}
+
+#p11
+{
+    padding-top: 10px;
+}
+
+#i3
+{
+    margin-right: 45px;
+    font-size: 22px;
+    opacity: 0.60;
+}
+
+.kind
+{
+    height: 700px;
+    width: 100%;
+    display: flex;
+    padding-top: 100px;
+}
+
+.silver
+{
+    margin-left: 25px;
+}
+
+#silver
+{
+    height: 580px;
+    width: 700px;
+    border: 4px solid #c5a16f;
+}
+
+.like
+{
+    padding: 20px;
+    margin-left: 40px;
+}
+
+#h10
+{
+    font-size: 60px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-weight: 500;
+}
+
+#p12
+{
+    padding-top: 10px;
+    font-size: 20px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    padding-bottom: 12px;
+}
+
+.ul2 #li2
+{
+    list-style: none;
+    font-size: 23px;
+    background-color: #ebe5dc;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 17px;
+    border-right: 4px solid #c5a16f;
+    border-bottom: 4px solid #c5a16f;
+}
+
+.ul2 #li2:hover
+{
+    background-color: #c5a16f;
+    transition: 0.3s all ease-in;
+}
+
+#p13
+{
+    padding-top: 20px;
+}
+
+#p14
+{
+    padding-top: 20px;
+}
+
+#p15
+{
+    padding-top: 20px;
+}
+
+#i4
+{
+    font-size: 22px;
+    opacity: 0.60;
+    margin-right: 60px;
+}
+
+.a6
+{
+    padding-top: 35px;
+}
+
+#a6
+{
+    text-decoration: none;
+    font-size: 22px;
+    background-color: #32477c;
+    letter-spacing: -1px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    padding: 12px 30px 12px 30px;
+    border-radius: 50px;
+}
+
+#a6:hover
+{
+    background-color: #c5a16f;
+    transition: 0.3s all ease-in;
+}
+
+.next
+{
+    height: 400px;
+    width: 100%;
+    background-color: #f9f8f5;
+    display: flex;
+}
+
+.find
+{
+    text-align: center;
+    padding-top: 50px;
+}
+
+#h11
+{
+    font-size: 60px;
+    font-weight: 400;
+    letter-spacing: -1px;
+}
+
+#p16
+{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 20px;
+    padding-top: 12px;
+    opacity: 0.80;
+}
+
+.ring
+{
+    margin-left: 60px;
+}
+
+#ring
+{
+    height: 400px;
+    width: 700px;
+}
+
+.a7
+{
+    padding-top: 50px;
+}
+
+#a7
+{
+    text-decoration: none;
+    font-size: 22px;
+    background-color: #32477c;
+    letter-spacing: -1px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    padding: 12px 30px 12px 30px;
+    border-radius: 50px;
+}
+
+#a7:hover
+{
+    background-color: #c5a16f;
+    transition: 0.3s all ease-in;
+}
+
+.newsletter
+{
+    height: 700px;
+    width: 100%;
+    background-color: #ebe5dc;
+}
+
+.links
+{
+    display: flex;
+    padding-bottom: 30px;
+}
+
+.sign
+{
+    padding-top: 65px;
+    margin-left: 20px;
+}
+
+#h12
+{
+    font-size: 37px;
+    font-weight: 300;
+}
+
+#p17
+{
+    font-size: 20px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-top: 8px;
+    opacity: 0.80;
+}
+
+.up
+{
+    padding-top: 30px;
+    margin-left: 10px;
+}
+
+#up
+{
+    padding: 18px;
+    width: 380px;
+    border: none;
+    border-radius: 50px;
+    font-size: 20px;
+}
+
+#up1
+{
+    padding: 18px;
+    width: 100px;
+    background-color: #32477c;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px;
+    opacity: 0.90;
+}
+
+#up1:hover
+{
+    background-color: #c5a16f;
+    transition: 0.3s all ease-in;
+}
+
+.Quick
+{
+    padding-top: 70px;
+    margin-left: 250px;
+}
+
+#h13
+{
+    font-size: 35px;
+    font-weight: 300;
+}
+
+.ul3
+{
+    padding-top: 10px;
+}
+
+.ul3 #li3
+{
+    font-size: 18px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    list-style: none;
+    padding-top: 15px;
+}
+
+.ul3 #li3 #a8
+{
+    text-decoration: none;
+    color: black;
+}
+
+.ul3 #li3 #a8:hover
+{
+    color: #c5a16f;
+}
+
+.Other
+{
+   padding-top: 70px;
+   margin-left: 110px;
+}
+
+.follow
+{
+    padding-top: 70px;
+    margin-left: 80px;
+}
+
+.Elizabeth
+{
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: 1px solid black;
+}
+
+#Elizabeth
+{
+    
+    height: 200px;
+    width: 400px;
+    padding-top: 100px;
+}
+
+.rights
+{
+    height: 45px;
+    width: 100%;
+    background-color: #c5a16f;
+}
+
+#p18
+{
+    font-size: 20px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    padding-top: 10px;
+}
+
+
+
+
+/* ============================================================
+   RESPONSIVE MEDIA QUERIES
+   Laptop -> Tablet -> Mobile
+   Ye code apni original CSS file ke END mein paste kar dein
+   (taake specificity/cascade sahi order mein rahe)
+   ============================================================ */
+
+
+/* ============================================================
+   1) LAPTOP  (max-width: 1440px)
+   Bade laptop/small-desktop screens ke liye thoda fine-tune
+   ============================================================ */
+@media (max-width: 1440px) {
+
+    #img { width: 550px; height: 500px; }
+
+    .passion { padding-top: 80px; }
+
+    #silver { width: 550px; height: 500px; }
+
+    .Quick { margin-left: 150px; }
+    .Other { margin-left: 60px; }
+    .follow { margin-left: 50px; }
+
+    .img-box { width: 400px; }
+    .img-box1 { width: 610px; }
+
+    #ring { width: 550px; }
+}
+
+
+/* ============================================================
+   2) TABLET  (max-width: 1024px)
+   Har section stack (column) ho, center aligned, images/text
+   dono taraf se equal center mein
+   ============================================================ */
+@media (max-width: 1024px) {
+
+    /* ---------- NAVBAR (already responsive - kept as is) ---------- */
+    .main {
+        justify-content: space-between;
+        align-items: center;
+        position: relative;
+    }
+    .menu-toggle { display: block; }
+    .ul {
+        position: absolute;
+        top: 90px;
+        left: 0;
+        width: 100%;
+        background: white;
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+        z-index: 999;
+    }
+    .ul.active { display: flex; }
+    .ul #li { margin: 18px 0; text-align: center; }
+    #i { margin: 15px 0; }
+    .box { display: none; }
+    .logo img { width: 150px; }
+
+    /* ---------- HERO (.image) ---------- */
+    .image { height: auto; padding-bottom: 60px; text-align: center; }
+    #h1, #h2, #h3 { margin-left: 0; font-size: 42px; text-align: center; }
+    #p1 { margin-left: 0; text-align: center; padding: 0 20px; }
+    .box1 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 25px auto 0;
+        gap: 15px;
+    }
+    #a3 { margin-left: 0; }
+
+    /* ---------- PASSION SECTION ---------- */
+    .passion {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding-top: 60px;
+    }
+    .img { margin-left: 0; }
+    #img { width: 85%; height: auto; }
+    .Family { margin-left: 0; margin-top: 30px; width: 85%; }
+    #h4 { font-size: 42px; }
+
+    /* ---------- COLLECTION SECTION ---------- */
+    .collection { padding-top: 60px; }
+    #h6 { font-size: 42px; }
+    .img1, .img2 {
+        flex-direction: column;
+        align-items: center;
+        margin-left: 0;
+    }
+    .img-box, .img-box1 {
+        width: 85%;
+        margin-left: 0;
+        margin-bottom: 20px;
+    }
+    .img-box img, .img-box1 img { height: 300px; }
+
+    /* ---------- SIGNATURE SECTION ---------- */
+    .Signature {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        padding: 40px 0;
+        text-align: center;
+    }
+    #egg { margin-left: 0; height: 400px; width: 85%; object-fit: cover; }
+    .h8 { margin-left: 0; text-align: center; }
+    #h8 { font-size: 42px; }
+    .ul1 { display: flex; flex-direction: column; align-items: center; width: 100%; }
+    .ul1 #li1 { width: 85%; text-align: center; }
+
+    /* ---------- KIND SECTION ---------- */
+    .kind {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        padding-top: 60px;
+        text-align: center;
+    }
+    .silver { margin-left: 0; }
+    #silver { width: 85%; height: auto; }
+    .like { margin-left: 0; }
+    #h10 { font-size: 42px; }
+    .ul2 { display: flex; flex-direction: column; align-items: center; }
+    .ul2 #li2 { width: 85%; text-align: center; }
+    .a6 { display: flex; justify-content: center; }
+
+    /* ---------- NEXT SECTION ---------- */
+    .next {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        padding: 40px 0;
+        text-align: center;
+    }
+    #h11 { font-size: 42px; }
+    #p16 { margin-left: 0; }
+    .ring { margin-left: 0; }
+    #ring { width: 85%; height: auto; }
+    .a7 { display: flex; justify-content: center; }
+
+    /* ---------- NEWSLETTER SECTION ---------- */
+    .newsletter { height: auto; padding: 50px 0; }
+    .links {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .sign, .Quick, .Other, .follow {
+        margin-left: 0;
+        padding-top: 40px;
+        width: 85%;
+        text-align: center;
+    }
+    .up { margin-left: 0; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+    #up { width: 85%; }
+    .ul3 { text-align: center; }
+
+    /* ---------- FOOTER ---------- */
+    .Elizabeth { flex-direction: column; text-align: center; }
+    #Elizabeth { padding-top: 0; width: 250px; height: auto; }
+    .rights { text-align: center; }
+}
+
+
+/* ============================================================
+   3) MOBILE  (max-width: 480px)
+   Har text/image bilkul center, footer bhi fully center
+   ============================================================ */
+@media (max-width: 480px) {
+
+    /* ---------- NAVBAR ---------- */
+    .logo img { width: 120px; }
+    .menu-toggle { font-size: 26px; padding: 25px; }
+    .ul #li #a { font-size: 18px; }
+
+    /* ---------- HERO (.image) ---------- */
+    .image { height: auto; padding: 40px 15px; }
+    #h1, #h2 { font-size: 28px; padding-top: 20px; }
+    #h3 { font-size: 32px; padding-top: 10px; }
+    #p1 { font-size: 16px; padding: 15px 10px 0; }
+    .box1 { margin-top: 20px; gap: 12px; }
+    #a1, #a2, #a3, #a4, #a5 {
+        font-size: 16px;
+        padding: 14px 18px;
+        text-align: center;
+    }
+
+    /* ---------- PASSION SECTION ---------- */
+    .passion { padding-top: 40px; }
+    #img { width: 100%; border-width: 3px; }
+    .Family { width: 100%; padding: 0 15px; }
+    #h4 { font-size: 28px; }
+    #p2, #p3, #p4 { font-size: 16px; }
+
+    /* ---------- COLLECTION SECTION ---------- */
+    .collection { padding-top: 40px; }
+    #h6 { font-size: 28px; }
+    .img-box, .img-box1 { width: 100%; }
+    .img-box img, .img-box1 img { height: 220px; }
+    .img-text, .img-text1 { font-size: 18px; }
+    .a5 { padding-top: 40px; padding-bottom: 40px; }
+
+    /* ---------- SIGNATURE SECTION ---------- */
+    .Signature { padding: 30px 15px; }
+    #egg { width: 100%; height: 280px; }
+    #h8 { font-size: 28px; }
+    .ul1 #li1 { width: 100%; font-size: 16px; padding: 12px; }
+    #p5, #p6, #p7, #p8, #p9, #p10, #p11 { font-size: 15px; }
+
+    /* ---------- KIND SECTION ---------- */
+    .kind { padding-top: 40px; }
+    #silver { width: 100%; height: auto; border-width: 3px; }
+    #h10 { font-size: 28px; }
+    #p12 { font-size: 16px; }
+    .ul2 #li2 { width: 100%; font-size: 17px; padding: 12px; }
+    #a6 { font-size: 17px; padding: 10px 22px; }
+
+    /* ---------- NEXT SECTION ---------- */
+    .next { padding: 30px 15px; }
+    #h11 { font-size: 28px; }
+    #p16 { font-size: 16px; }
+    #ring { width: 100%; height: auto; }
+    #a7 { font-size: 17px; padding: 10px 22px; }
+
+    /* ---------- NEWSLETTER SECTION ---------- */
+    .newsletter { padding: 30px 15px; }
+    .sign, .Quick, .Other, .follow { width: 100%; padding-top: 30px; }
+    #h12 { font-size: 26px; }
+    #h13 { font-size: 24px; }
+    #p17 { font-size: 16px; }
+    #up { width: 100%; max-width: 280px; padding: 14px; font-size: 16px; }
+    #up1 { width: 90px; padding: 14px; }
+    .ul3 #li3 { font-size: 16px; }
+
+    /* ---------- FOOTER ---------- */
+    .Elizabeth { padding: 15px; }
+    #Elizabeth { width: 180px; }
+    .rights { height: auto; padding: 8px 0; }
+    #p18 { font-size: 15px; padding-top: 0; }
+}
